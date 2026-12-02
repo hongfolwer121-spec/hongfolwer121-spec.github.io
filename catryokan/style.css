@@ -1,0 +1,23 @@
+:root{--accent:#8a4b2a;--accent2:#d9893d;--bg:#f7f1e8;--text:#2b2320;--sub:#7a6a5f;--card:#fffdf9;--line:#e8ddd0}
+@media (prefers-color-scheme:dark){:root{--accent:#e0a875;--accent2:#f0b56b;--bg:#17120f;--text:#efe6dc;--sub:#a99a8d;--card:#221b17;--line:#3a2f28}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.75;word-break:keep-all}
+header{background:#5a3220;color:#fff;padding:18px 16px}
+header .in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}
+header img{width:44px;height:44px;border-radius:10px;display:block}
+header .brand{font-size:20px;font-weight:800}
+header .brand b{color:var(--accent2)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin-bottom:16px}
+h1{font-size:24px;margin:0 0 4px}
+h2{font-size:18px;margin:28px 0 8px;color:var(--accent)}
+.meta{color:var(--sub);font-size:14px;margin-top:0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{background:rgba(138,75,42,.08)}
+.tbl{overflow-x:auto}
+a{color:var(--accent);overflow-wrap:anywhere}
+code{font-size:.92em}
+ul,ol{padding-left:22px}
+.links{text-align:center;font-size:14px}
+footer{text-align:center;color:var(--sub);font-size:13px;padding:24px 16px}
